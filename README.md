@@ -1,6 +1,5 @@
 <!-- HEADER -->
 <div align="center">
-
   <img src="./assets/naruto.jpeg" width="100%" alt="Profile banner" />
 
   <a href="https://git.io/typing-svg">
