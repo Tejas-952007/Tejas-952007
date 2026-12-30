@@ -69,7 +69,7 @@ I work on Generative AI and RAG, Agentic AI, Machine Learning, Full-Stack and DS
 
 ## 🎮 Side Project
 
-[**SteelSlight**](https://github.com/Tejas-952007/SteelSight): a fitness website I am building for fun.
+[**BriefReady**](https://github.com/Tejas-952007/BriefReady): This is Website built for Freelancer(New Freelancer) .
 
 `Next.js` `React` `TypeScript` `Three.js` `GSAP` `Tailwind CSS`
 
